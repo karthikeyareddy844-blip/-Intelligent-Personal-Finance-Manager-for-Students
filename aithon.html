@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Intelligent Personal Finance Manager</title>
+  <link rel="stylesheet" href="ultimate-glassmorphism.css" />
+
+</head>
+<body>
+  <script src="expense-script.js"></script>
+  <h1>Intelligent Personal Finance Manager</h1>
+
+  <form id="expenseForm" autocomplete="off">
+    <div class="field">
+      <input type="text" id="description" name="description" placeholder=" " required />
+      <label for="description">Expense Description</label>
+    </div>
+
+    <div class="field">
+      <input type="number" id="amount" name="amount" placeholder=" " step="0.01" min="0" required />
+      <label for="amount">Amount</label>
+    </div>
+
+    <div class="field">
+      <input type="text" id="category" name="category" placeholder=" " />
+      <label for="category">Category (optional)</label>
+    </div>
+
+    <button type="submit">Add Expense</button>
+  </form>
+
+
+</body>
+</html>
